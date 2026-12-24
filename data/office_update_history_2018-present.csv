@@ -1,13 +1,11 @@
 Release Date,Channel,Version,Build
-2026-12-21,Current Channel,2611,20625.20262
-2026-12-19,,2611,20625.20254
-2026-12-19,Current Channel,2611,20625.20254
-2026-12-19,Monthly Enterprise Channel,2611,20625.20254
-2026-12-15,,2610,20527.20288
-2026-12-15,,2611,20625.20232
-2026-12-15,Current Channel,2611,20625.20232
-2026-12-15,Monthly Enterprise Channel,2611,20625.20232
-2026-12-15,Monthly Enterprise Channel,2610,20527.20288
+2026-12-18,Current Channel,2611,20625.20254
+2026-12-18,Monthly Enterprise Channel,2611,20625.20254
+2026-12-18,Monthly Enterprise Channel,2610,20527.20296
+2026-12-18,Monthly Enterprise Channel,2609,20430.20348
+2026-12-18,Semi-Annual Enterprise Channel,2611,20625.20254
+2026-12-18,Semi-Annual Enterprise Channel,2610,20527.20296
+2026-12-18,Semi-Annual Enterprise Channel,2609,20430.20348
 2026-12-08,Current Channel,2611,20625.20206
 2026-12-08,Monthly Enterprise Channel,2611,20625.20204
 2026-12-08,Monthly Enterprise Channel,2610,20527.20278
@@ -15,7 +13,6 @@ Release Date,Channel,Version,Build
 2026-12-08,Semi-Annual Enterprise Channel,2611,20625.20202
 2026-12-08,Semi-Annual Enterprise Channel,2610,20527.20276
 2026-12-08,Semi-Annual Enterprise Channel,2609,20430.20332
-2026-12-01,Current Channel,2611,20625.20174
 2026-11-23,Current Channel,2611,20625.20142
 2026-11-17,Current Channel,2611,20625.20108
 2026-11-10,Current Channel,2610,20527.20196
